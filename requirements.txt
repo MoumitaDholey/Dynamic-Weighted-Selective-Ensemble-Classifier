@@ -1,0 +1,6 @@
+# Tested with Python 3.10
+numpy==1.23.5
+pandas==2.3.3
+scikit-learn==1.2.2
+matplotlib
+deslib==0.3.5
